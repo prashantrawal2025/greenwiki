@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Share Your Ideas — Green Wiki</title>
+<meta name="description" content="Green Wiki: Share Your Ideas — Developed by Prashant Rawal" />
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="header">
+    <h1>Green Wiki — Environmental Awareness & Ideas Portal</h1>
+    <p class="small">Developed by <strong>Prashant Rawal</strong> — IEC College of Engineering and Technology, Greater Noida (U.P.)</p>
+  </header>
+
+  <main class="container">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="human-impact.html">How Humans Impact</a>
+      <a href="renewable-energy.html">Renewable Energy</a>
+      <a href="waste-management.html">Waste Management</a>
+      <a href="ideas.html">Ideas</a>
+    </nav>
+
+    <div class="grid">
+      <div>
+        <div class="card">
+          
+<h2>Share Your Ideas to Protect the Environment</h2>
+<div class="article">
+  <p>This page collects community suggestions. Your idea is stored locally in your browser and can be exported by the site owner as JSON.</p>
+  <h3>How to Submit</h3>
+  <ol>
+    <li>Write a short, actionable idea in the box on the right.</li>
+    <li>Click 'Submit Idea' — it will appear in Recent Ideas.</li>
+    <li>To share ideas with your teacher, use the Export Ideas button on any page.</li>
+  </ol>
+</div>
+
+        </div>
+      </div>
+      <aside>
+        <div class="card">
+          <h3>Quick Links</h3>
+          <ul class="small">
+            <li><a href="human-impact.html">How Humans Impact the Environment</a></li>
+            <li><a href="plastic-pollution.html">Plastic Pollution</a></li>
+            <li><a href="renewable-energy.html">Renewable Energy</a></li>
+            <li><a href="waste-management.html">Waste Management</a></li>
+            <li><a href="ideas.html">Share Ideas</a></li>
+          </ul>
+        </div>
+        <div class="card" style="margin-top:12px">
+          <h3>Community Ideas</h3>
+          <p class="small">Submit short, actionable ideas. Stored locally.</p>
+          <textarea id="ideaInput" placeholder="E.g., Organize a campus clean-up"></textarea><br>
+          <button class="btn" onclick="saveIdea()">Submit Idea</button>
+          <div style="margin-top:12px"><strong class="small">Recent</strong><ul id="ideaList" class="small" style="list-style:none;padding-left:0;margin-top:8px"></ul></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="small">© 2025 Green Wiki — Developed by <strong>Prashant Rawal</strong> | IEC College of Engineering and Technology, Greater Noida</div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
